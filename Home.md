@@ -1,6 +1,6 @@
 
 # Forberedelse
-Forberedelse
+
 1.	Option: Dan en tabel template i MSSQL eller som shapefil i QGIS, som kan danne basis for at oprette skemaer i geo.os2geo.dk (script i pakke)
 2.	Eksporter denne template til GeoJSON (UTF-8, EPSG:4326) – brug QGIS til dette
 3.	Eksporter GeoJSON med polygon til straksafgørelse, der må kun være én polygon pr. GeoJSON, eksempel én fil til kommunegrænse inden for hvilken man gerne må indberette og én fil til statsveje inden for hvilken man ikke må indberette. Der skal som minimum være en afgrænsning af det område inden for hvilket der må indberettes, typisk kommuen.
