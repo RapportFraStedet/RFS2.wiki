@@ -121,11 +121,9 @@ Email templates bør først sættes op efter der er lavet en brugerflade, da der
 
 `    <img src="http://geo.os2geo.dk/couchdb/[database-id]/<%= doc._id %>/billede 1">`
 `    <img src="http://geo.os2geo.dk/couchdb/[database-id]/<%= doc._id %>/tn_billede 1">`
-
     2.	Alle andre oplysninger indsættes i emailen ved at skrive
 
     `<%= doc.properties.[property navn] %>`
-
     3.	Det unikke id skal bruges til at linke til indberetningen. Det indsættes med
 
 `    <a href="http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/organizations/[Organisationenn id]/[brugerfladekonfigurationsid]/menu?layer=[id på laget i brugerkonfigurationen]&id=<%= doc._id %>" target="_blank" >Åben indberetning</a>`
