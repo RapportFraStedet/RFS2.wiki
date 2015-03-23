@@ -281,29 +281,6 @@ http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/w
 Med
 rfs:// så linket kommer til at se sådan ud:
 rfs://organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu 
-Bilag 1
 
-http://geo.os2geo.dk/couchdb/db-47140142eff6d2b5fbd6dd4fe722fe93/_all_docs?incluce_docs=true
-
-
-Forståelse
-Almen kendt	geo.os2geo.dk	beskrivelse
-MSSQL eller PostGIS	CouchDB	Geo.os2geo.dk benytter CouchDB, som er en NoSQL database. Med dette skal forstås, at databasen kan indeholde ustruktureret data i såkaldte dokumenter. Hvert dokument kan have forskellig struktur med mindre der er sat et valideringsskema på databasen.
-
-Database
-	--	--
-Tabel	Database	
-
-Design	Schema	I geo.os2geo.dk anvendes JSON og GeoJSON dokumenter til at indeholde data. JSON og GeoJSON dokumenter struktureres ved hjælp af et schema. 
-
-
-Kolonne	Properties	I et skema defineres en række properties, som svarer til en kolonne. Dog kan en property indeholde flere underproperties, lister, objekter (fx filer eller billeder). Det defineres også under property om feltet skal være obligatorisk og om der er begrænsninger på indholdet fx at værdierne skal være min 10 og max 100, eller en ordliste med tilladte værdier, om én eller flere værdier er tilladt etc. Dette kaldes keywords.
-
-Datatype	Typer	Hver property skal have defineret en type – om det er string, integer, object osv.
-
-Række	Dokument	Et dokument svarer til en række i databasen.
-
-
-Bilag 2
  
 
