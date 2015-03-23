@@ -71,13 +71,13 @@ Valideringsskema på baggrund af eksisterende GeoJson fil (Upload og data)
 37.	Udvid den grå bjælke og herunder den blå bjælke hvori der står object og scroll lidt ned.
 38.	De kolonner, der var med i den uploadede GeoJSON fil er automatisk blevet oprettet som properties.
 39.	Udvid hver property én for én
-⋅⋅1.	Hvis en property er påkrævet skal der afkrydses ud for ”required”.
-⋅⋅2.	Hvis en property altid skal være udfyldt med en default værdi skrives dette i default feltet
-⋅⋅3.	I titlen kan skrives en mere sigende beskrivelse, der bliver synlig i formularen.
+    1.	Hvis en property er påkrævet skal der afkrydses ud for ”required”.
+    2.	Hvis en property altid skal være udfyldt med en default værdi skrives dette i default feltet
+    3.	I titlen kan skrives en mere sigende beskrivelse, der bliver synlig i formularen.
 40.	Hver property har en grå bjælke hvori der står type, udvid denne og kontroller eller tilpas datatypen:
-a.	Hvis en property skal have foruddefinerede valgmuligheder, skal typen være string og værdierne tilføjes under enum.
-b.	Hvis en property er en dato skal typen være string og formatet skal sættes til data-time
-c.	Hvis en property skal anvendes som ja/nej felt-typen skal vælges boolean. Hvis borgeren fx skal angive om denne ønsker en email kvittering, skal der være en property til at indeholde denne information. Den kunne fx hedde Kvittering.
+    1.	Hvis en property skal have foruddefinerede valgmuligheder, skal typen være string og værdierne tilføjes under enum.
+    2.	Hvis en property er en dato skal typen være string og formatet skal sættes til data-time
+    3.	Hvis en property skal anvendes som ja/nej felt-typen skal vælges boolean. Hvis borgeren fx skal angive om denne ønsker en email kvittering, skal der være en property til at indeholde denne information. Den kunne fx hedde Kvittering.
 41.	Der kan tilføjes flere properties efter behov.
 42.	Hvis en borger skal have en kvittering såfremt denne har opgivet sin emailadresse og valgt at ville modtage en kvittering, skal der sættes dependencies.
 43.	Lige under de forskellige gule bjælker med properties er der en grå bjælke, hvori der står dependencies.
@@ -116,16 +116,15 @@ Email templates bør først sættes op efter der er lavet en brugerflade, da der
 62.	Hav en HTML klar og kopier denne ind i HTML feltet.
 63.	Tilføj email template:
 
-a.	Hvis indberetningens _attachment skal indsættes i email anvendes dette
+    1.	Hvis indberetningens _attachment skal indsættes i email anvendes dette
 <img src="http://geo.os2geo.dk/couchdb/[database-id]/<%= doc._id %>/billede 1">
 <img src="http://geo.os2geo.dk/couchdb/[database-id]/<%= doc._id %>/tn_billede 1">
 
-b.	Alle andre oplysninger indsættes i emailen ved at skrive
+    2.	Alle andre oplysninger indsættes i emailen ved at skrive
 <%= doc.properties.[property navn] %>
 
-c.	Det unikke id skal bruges til at linke til indberetningen. Det indsættes med
+    3.	Det unikke id skal bruges til at linke til indberetningen. Det indsættes med
 <a href="http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/organizations/[Organisationenn id]/[brugerfladekonfigurationsid]/menu?layer=[id på laget i brugerkonfigurationen]&id=<%= doc._id %>" target="_blank" >Åben indberetning</a>
-
 
 64.	Tip! Det er bedst at sætte template op, når man har mindst én indberetning – ellers kan man ikke rigtig teste udseendet, og de forskellige id’er der skal indsættes genereres først når brugerkonfigurationen er oprettet.
 65.	Text: indsæt noget tekst. Nogle mail-programmer kan ikke læse HTML, hvorfor der skal være en alternativ tekst. Teksten skal således være den samme som HTML Der skal være udfyldt noget i Text.
@@ -135,6 +134,7 @@ c.	Det unikke id skal bruges til at linke til indberetningen. Det indsættes med
 69.	Udvid Email feltet
 70.	Om en indberetter skal modtage en emailkvittering kan afhænge af om denne har sagt ja til at modtage email. En sådan afhængighed skal i så fald være sat som dependency i valideringsskemaet). Hvis der er indsat en afhængighed, skal der i email feltet tilføjes den property, som afhængigheden er hægtet op på. Dette kunne fx være en property, der hedder kvittering. Sæt et kryds.
 71.	Personer, anvendes kun i de emailtemplates, som skal sendes til sagsbehandlere. Her vælges de sagsbehandlere, der skal have email. Når en person er tilføjet kan vælges hvornår en sagsbehandler skal modtage en email fx ved bestemte indberetningstyper.
+
 
 
 ## Fulltext
