@@ -12,20 +12,20 @@
 9.	Option: regneark eller lignende med overblik over alle MiniMaps (se nedenfor)
 
 # Din organisation
-Brugere
+## Brugere
 Her oprettes de brugere, der skal kunne redigere indberetninger. Brugeren oprettes med email-adressen og får automatisk tilsendt en email, som skal bekræftes. Brugeren kan være enten administrator eller bruger. Administrator kan sætte løsningerne op, mens brugerne er de sagsbehandlere der skal modtage og redigere data med løsningerne.
 
-MBTiles
+## MBTiles
 Vejledning til at danne MBTiles er ikke inkluderet her. Men hvis du har et datasæt med MBTiles kan disse uploades her og anvendes i offline løsninger.
 
-Info
+## Info
 Under info kan du uploade et kommunelogo.
 
-Database
+# Database
 1.	Log ind på geo.os2geo.dk (eller geo.os2geo.dk, når det er klar)
 2.	Opret en ny database under din organisation
 
-Validering, Upload og Data
+## Validering, Upload og Data
 Valideringsskema på baggrund af eksisterende GeoJson fil (Upload og data)
 3.	Klik på Upload
 4.	Upload en GeoJson fil til databasen – dermed oprettes automatisk et valideringsskema, som dog skal rettes til i forhold til datatype. Der må ikke være null værdier i GeoJson filen.
@@ -35,7 +35,7 @@ Valideringsskema på baggrund af eksisterende GeoJson fil (Upload og data)
 8.	Nederst i skemaer ses en blå bjælke, hvori der står object. Udvid den blå bjælke.
 9.	Du kan nu finde en grå bjælke, hvori der står properties – denne er allerede udvidet. Herunder igen er der properties, hvor du finder en række gule bjælker. Læg mærke til de gule overskrifter ”geometry” og ”properties”, det er primært dem der skal redigeres. Derudover skal der tilføjes en ekstra property, _attachments, hvis man fx ønsker at kunne vedhæfte billeder og/eller filer til en registrering, se videre forklaring nedenfor.
 
-_attachments
+### _attachments
 10.	Klik på det lille plus ud for properties i den grå bjælke, hvori der står properties.
 11.	Der tilføjes en gul bjælke, hvori der står et langt id.
 12.	Omdøb id’et til _attachments.
@@ -55,7 +55,7 @@ _attachments
 26.	Scroll helt op til overskriften _attachments og fold denne sammen igen.
 27.	Gem
 
-geometry
+### geometry
 28.	Udvid ”geometry”
 29.	Geometry skal være required (default)
 30.	Der fremkommer en blå object bjælke, udvid denne og scroll lidt ned til du ser seks gule bjælker, der hver indeholder en geometritype.
@@ -64,7 +64,7 @@ geometry
 33.	Scroll op til geometry overskriften og fold denne sammen
 34.	Gem
 
-properties
+### properties
 35.	Udvid properties
 36.	Der fremkommer en grå bjælke, hvori der står type (bemærk at det ikke er den gule bjælke lige nedenunder, hvor der også står type)
 37.	Udvid den grå bjælke og herunder den blå bjælke hvori der står object og scroll lidt ned.
