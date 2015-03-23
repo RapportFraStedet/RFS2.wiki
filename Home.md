@@ -27,6 +27,7 @@ Under info kan du uploade et kommunelogo.
 
 ## Validering, Upload og Data
 Valideringsskema på baggrund af eksisterende GeoJson fil (Upload og data)
+
 3.	Klik på Upload
 4.	Upload en GeoJson fil til databasen – dermed oprettes automatisk et valideringsskema, som dog skal rettes til i forhold til datatype. Der må ikke være null værdier i GeoJson filen.
 5.	Du kan se indholdet i tabellen ved at klikke på ”Data” og under visning vælge /properties/
@@ -70,9 +71,9 @@ Valideringsskema på baggrund af eksisterende GeoJson fil (Upload og data)
 37.	Udvid den grå bjælke og herunder den blå bjælke hvori der står object og scroll lidt ned.
 38.	De kolonner, der var med i den uploadede GeoJSON fil er automatisk blevet oprettet som properties.
 39.	Udvid hver property én for én
-a.	Hvis en property er påkrævet skal der afkrydses ud for ”required”.
-b.	Hvis en property altid skal være udfyldt med en default værdi skrives dette i default feltet
-c.	I titlen kan skrives en mere sigende beskrivelse, der bliver synlig i formularen.
+⋅⋅1.	Hvis en property er påkrævet skal der afkrydses ud for ”required”.
+⋅⋅2.	Hvis en property altid skal være udfyldt med en default værdi skrives dette i default feltet
+⋅⋅3.	I titlen kan skrives en mere sigende beskrivelse, der bliver synlig i formularen.
 40.	Hver property har en grå bjælke hvori der står type, udvid denne og kontroller eller tilpas datatypen:
 a.	Hvis en property skal have foruddefinerede valgmuligheder, skal typen være string og værdierne tilføjes under enum.
 b.	Hvis en property er en dato skal typen være string og formatet skal sættes til data-time
