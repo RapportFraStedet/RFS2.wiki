@@ -86,8 +86,8 @@ Valideringsskema på baggrund af eksisterende GeoJson fil (Upload og data)
 46.	Dernæst tilføjes i det blanke felt den property, som Kvittering skal være afhængig af – altså Email property.
 47.	Gem
 
-Genbrug af skema
-48.	Schema’et kopieres ved at klikke på tekst og kopiere hele teksten. Denne tekst kan med fordel deles med kolleger.
+**Genbrug af skema**
+Schema’et kopieres ved at klikke på tekst og kopiere hele teksten. Denne tekst kan med fordel deles med kolleger.
 
 
 ## Sikkerhed
