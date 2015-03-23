@@ -103,7 +103,9 @@ Sikkerhedsniveau 2 – hvem kan rette i databasen
 55.	Beskrivelsesfeltet kan indeholde HTML. Feltet Link virker ikke, link skal skrives direkte i beskrivelsesfeltet som HTML kode.
 
 ## Emailtemplate
+
 Email templates bør først sættes op efter der er lavet en brugerflade, da der genereres nogle id numre, som skal anvendes i emailen.
+
 56.	Klik på emailtemplate og opret en email-kvittering
 57.	Navnet på kvitteringen kommer til at stå i emailens emne-felt.
 58.	Der kan oprettes en email-template for hver action (opret, )
@@ -112,13 +114,17 @@ Email templates bør først sættes op efter der er lavet en brugerflade, da der
 61.	Hav en css klar og kopier dette ind i CSS feltet
 62.	Hav en HTML klar og kopier denne ind i HTML feltet.
 63.	Tilføj email template:
+
 a.	Hvis indberetningens _attachment skal indsættes i email anvendes dette
 <img src="http://geo.os2geo.dk/couchdb/[database-id]/<%= doc._id %>/billede 1">
 <img src="http://geo.os2geo.dk/couchdb/[database-id]/<%= doc._id %>/tn_billede 1">
+
 b.	Alle andre oplysninger indsættes i emailen ved at skrive
 <%= doc.properties.[property navn] %>
+
 c.	Det unikke id skal bruges til at linke til indberetningen. Det indsættes med
 <a href="http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/organizations/[Organisationenn id]/[brugerfladekonfigurationsid]/menu?layer=[id på laget i brugerkonfigurationen]&id=<%= doc._id %>" target="_blank" >Åben indberetning</a>
+
 64.	Tip! Det er bedst at sætte template op, når man har mindst én indberetning – ellers kan man ikke rigtig teste udseendet, og de forskellige id’er der skal indsættes genereres først når brugerkonfigurationen er oprettet.
 65.	Text: indsæt noget tekst. Nogle mail-programmer kan ikke læse HTML, hvorfor der skal være en alternativ tekst. Teksten skal således være den samme som HTML Der skal være udfyldt noget i Text.
 66.	Ved at klikke på opdater vises output-eksempel i højre side.
@@ -253,7 +259,7 @@ Det kan anbefales at lave en enkelt indberetning med hver type, der skal tematis
 •	Tilføj de ønskede widgets
 •	Adressesøgning: begræns evt. adressesøgningen til kun at dække kommunen ved i options at skrive kommunekode=[kommunekode med foranstillet 0]
 •	Indberetninger: Vælg hvilket lag, der er indberetningslaget
-o	Beskrivelsen er den hjælpetekst som borgeren bliver mødt med.
+•	Beskrivelsen er den hjælpetekst som borgeren bliver mødt med.
 •	Kortkontrol: hvis lag skal kunne vælges til og fra (vis ved opstart flueben har vist ingen effekt)
 •	Offlinemap: hvis løsningen skal kunne anvendes offline
 •	
@@ -283,4 +289,3 @@ rfs:// så linket kommer til at se sådan ud:
 rfs://organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu 
 
  
-
