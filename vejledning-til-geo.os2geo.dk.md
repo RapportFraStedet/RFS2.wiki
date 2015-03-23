@@ -221,18 +221,18 @@ Tip! Du kan få hjælp til at finde disse bounds på denne side: [http://itouchm
 
 ### Kort - Overlay
 40.	Der kan laves overlay på flere forskellige måder, de mest anvendte er at bruge data fra databasen, GeoJSON filer, der uploades eller de strakslag, der er oprettet til løsningen. 
-1.	Vælg type GeoJSON og upload en en GeoJSON fil.
+    * Vælg type GeoJSON og upload en en GeoJSON fil.
 
 **Databasen**
 
 41.	Tilføj et overlay ved at klikke på det lille plus ud for 'Overlays' og giv det et sigende navn.
-a.	Vælg Type Database og vælg herefter en database.
-b.	Hvis et overlay er den database, der skal indeholde indberetningerne, skal der sættes kryds ved ”Repliker data fra app til server, så de kan opdateres offline”. Det vil give mest mening af kalde dette lag for ”Mine indberetninger”, da det kun er den enkelte brugers indberetninger, der vises i kortet.
-c.	Hvis et overlay skal vise alle indberetningerne, skal der laves endnu et overlay med samme database, men hvor der ikke er krydset af i de to ”Repliker…” felter.
+    1. Vælg Type Database og vælg herefter en database.
+    2. Hvis et overlay er den database, der skal indeholde indberetningerne, skal der sættes kryds ved ”Repliker data fra app til server, så de kan opdateres offline”. Det vil give mest mening af kalde dette lag for ”Mine indberetninger”, da det kun er den enkelte brugers indberetninger, der vises i kortet.
+    3.Hvis et overlay skal vise alle indberetningerne, skal der laves endnu et overlay med samme database, men hvor der ikke er krydset af i de to ”Repliker…” felter.
 
 **Liste**
 
-42.	I listen vælges de properties som man kan se, når man klikker på sin indberetning.
+I listen vælges de properties som man kan se, når man klikker på sin indberetning.
 
 **Formular geometry**
 
@@ -288,7 +288,7 @@ Det kan anbefales at lave en enkelt indberetning med hver type, der skal tematis
 * Opgaver: opgavestyring
 
 ### Sikkerhed
-62.	Tilføjes, hvis det kun skal være en sagsbehandlerløsning med adgangskode. Løsningen vil da ikke være synlig i rapportfrastedet appen.
+Tilføjes, hvis det kun skal være en sagsbehandlerløsning med adgangskode. Løsningen vil da ikke være synlig i rapportfrastedet appen.
 
 
 ## Tekst
