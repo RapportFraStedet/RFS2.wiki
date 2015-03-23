@@ -174,13 +174,17 @@ Der kan videreudvikles mange flere app's til ønskede formål, hvis de ikke pass
 
 ## Wizard
 ### Kort - baggrundskort (baselayers)
+
 **Tiles (xyz) - Open street map**
+
 16.	Som baggrundskort er Open Street Map (OSM) sat på default for hele Danmark. Dette kan justeres
 17.	Udvid Open Street Map og scroll lidt ned til du kommer til Bounds
 18.	Indsæt de koordinater, der afgrænser din kommune eller ønskede område
 19.	Tip! Du kan få hjælp til at finde disse bounds på denne side: http://itouchmap.com/latlong.html, eller ved at omdanne din kommunegrænse i QGIS til EPSG:4326 og kigge i metadata.
 20.	Attribution skal være udfyldt – det er et krav for at have lov til at anvende Open Street Map data.
+
 **Tiles (xyz) - WMS fra Geodatastyrelsen**
+
 21.	Klik på det lille plus til højre for Baselayers.
 22.	Der fremkommer nu en grå bjælke uden indhold
 23.	Udvid den grå bjælke
@@ -188,16 +192,19 @@ Der kan videreudvikles mange flere app's til ønskede formål, hvis de ikke pass
 25.	Hak af i ”Kræver ticket til Geodatastyrelsen” (der findes én fælles ticket, som benyttes for alle)
 26.	Vælg Type Tiles (xyz)
 27.	Vælg projection UTM32 / ETRS89 (EPSG:25832)
-28.	Sæt fx url til ortofoto forår: http://{s}.kortforsyningen.kms.dk/orto_foraar?ticket={ticket}&request=GetTile&version=1.0.0&service=WMTS&Layer=orto_foraar&style=default&format=image/jpeg&TileMatrixSet=View1&TileMatrix={zoom}&TileRow={y}&TileCol={x}
+28.	Sæt fx url til ortofoto forår: 
+`http://{s}.kortforsyningen.kms.dk/orto_foraar?ticket={ticket}&request=GetTile&version=1.0.0&service=WMTS&Layer=orto_foraar&style=default&format=image/jpeg&TileMatrixSet=View1&TileMatrix={zoom}&TileRow={y}&TileCol={x}`
 eller fx skærmkortet
-http://{s}.kortforsyningen.kms.dk/topo_skaermkort_daempet?ticket={ticket}&request=GetTile&version=1.0.0&service=WMTS&Layer=dtk_skaermkort_daempet&style=default&format=image/jpeg&TileMatrixSet=View1&TileMatrix={zoom}&TileRow={y}&TileCol={x}
+`http://{s}.kortforsyningen.kms.dk/topo_skaermkort_daempet?ticket={ticket}&request=GetTile&version=1.0.0&service=WMTS&Layer=dtk_skaermkort_daempet&style=default&format=image/jpeg&TileMatrixSet=View1&TileMatrix={zoom}&TileRow={y}&TileCol={x}`
 29.	I attribution skrives Geodatastyrelsen
 30.	I options feltet skrives
- {"continuousWorld":true,"zoom":"function (layer) { if (layer.z < 10) { return 'L0' + layer.z; } else { return 'L' + layer.z; } }"}
+` {"continuousWorld":true,"zoom":"function (layer) { if (layer.z < 10) { return 'L0' + layer.z; } else { return 'L' + layer.z; } }"}`
 31.	Sæt maxZoom til ca. 15 afhængig af din kommunestørrelse – eksperimenter med værdier fra 10-20.
 32.	Set Bounds
-Tip! Du kan få hjælp til at finde disse bounds på denne side: http://itouchmap.com/latlong.html, eller ved at omdanne din kommunegrænse i QGIS til EPSG:4326 og kigge i metadata.
+Tip! Du kan få hjælp til at finde disse bounds på denne side: [http://itouchmap.com/latlong.html](http://itouchmap.com/latlong.html), eller ved at omdanne din kommunegrænse i QGIS til EPSG:4326 og kigge i metadata.
+
 **MBTiles - Offline kort**
+
 33.	Hvis du ønsker at løsningen skal give mulighed for offline redigering, skal der oprettes et baselayer med MBtiles (dannelse af MBtiles er ikke med i denne vejledning).
 34.	Klik på det lille plus til højre for Baselayers.
 35.	Der fremkommer nu en grå bjælke uden indhold
@@ -211,15 +218,18 @@ Tip! Du kan få hjælp til at finde disse bounds på denne side: http://itouchma
 1.	Vælg type GeoJSON og upload en en GeoJSON fil.
 
 **Databasen**
+
 41.	Tilføj et overlay ved at klikke på det lille plus ud for 'Overlays' og giv det et sigende navn.
 a.	Vælg Type Database og vælg herefter en database.
 b.	Hvis et overlay er den database, der skal indeholde indberetningerne, skal der sættes kryds ved ”Repliker data fra app til server, så de kan opdateres offline”. Det vil give mest mening af kalde dette lag for ”Mine indberetninger”, da det kun er den enkelte brugers indberetninger, der vises i kortet.
 c.	Hvis et overlay skal vise alle indberetningerne, skal der laves endnu et overlay med samme database, men hvor der ikke er krydset af i de to ”Repliker…” felter.
 
 **Liste**
+
 42.	I listen vælges de properties som man kan se, når man klikker på sin indberetning.
 
 **Formular geometry**
+
 Under formular opsættes de felter, der bliver vist for borgeren som skal indberette.
 43.	Tilføj geometry (vises ikke for borgerne selvom den sættes på)
 44.	Udvid geometry og sæt typen til geometry.
@@ -227,11 +237,13 @@ Under formular opsættes de felter, der bliver vist for borgeren som skal indber
 46.	Fold geometry sammen.
 
 **Formular _attachments**
+
 47.	Tilføj formular felterne: _attachments (hvis sådanne er oprettet i databasen), udvid _attachments og tilføj de felter der er oprettet i valideringsskeamet (fx Billed1 og Billed2).
 48.	Udvid hvert felt og sæt typen til at være file.
 49.	Fold _attachments sammen
 
 **Formular properties**
+
 50.	Tilføj properties og udvid derefter properties og tilføj de felter, som skal vises for borgeren.
 51.	Udvid hvert felt og vælg den rigtige type afhængig af hvordan feltet skal fremstå for borgeren. Typen er default 'text'.
 52.	Hvis der skal tilføjes et af felterne er en dato, hvori der skal stemples tid og dato for selve indberetningen skal denne have type timestamp. Dette vises ikke for borgeren, medmindre det sættes kryds i readonly.
@@ -240,10 +252,12 @@ Under formular opsættes de felter, der bliver vist for borgeren som skal indber
 Fold Formular sammen
 
 **Selection style**
+
 Den stil hvormed et valgt object bliver vist.
 Fold Selection style sammen.
 
 **Tematisering**
+
 Det kan anbefales at lave en enkelt indberetning med hver type, der skal tematiseres på. Dermed kan man under tematisering blot vælge feltet og dette bliver automatisk tematiseret.
 54.	Vælg et felt
 55.	Vælg en farveskala
@@ -277,11 +291,11 @@ Her kan hele opsætningen ses i kodeform. Den kan kopieres og genbruges i andre 
 Ved at klikke på denne knap vises opsætningen som minimap i en browser.
 ## Online app
 Ved at klikke på denne knap vises opsætningen i en browser, men som den kommer til at se ud online i løsningen. Direkte link til en online løsning er (kan hentes fra browserens url felt):
-http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu
+`http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu`
 ### Offline app
 Ved at klikke på denne knap vises opsætningen, som den kommer til at se ud offline i løsningen.
 Tag det direkte link til onlineløsningen og erstat
-http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/ 
+`http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/ `
 Med
 rfs:// så linket kommer til at se sådan ud:
-rfs://organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu
+`rfs://organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu`
