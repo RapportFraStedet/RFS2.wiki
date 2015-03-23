@@ -22,7 +22,7 @@ Vejledning til at danne MBTiles er ikke inkluderet her. Men hvis du har et datas
 Under info kan du uploade et kommunelogo.
 
 # Database
-1.	Log ind på geo.os2geo.dk (eller geo.os2geo.dk, når det er klar)
+1.	Log ind på geo.os2geo.dk
 2.	Opret en ny database under din organisation
 
 ## Validering, Upload og Data
@@ -125,3 +125,163 @@ Email templates bør først sættes op efter der er lavet en brugerflade, da der
 
     3.	Det unikke id skal bruges til at linke til indberetningen. Det indsættes med
 `    <a href="http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/organizations/[Organisationenn id]/[brugerfladekonfigurationsid]/menu?layer=[id på laget i brugerkonfigurationen]&id=<%= doc._id %>" target="_blank" >Åben indberetning</a>`
+64.	Tip! Det er bedst at sætte template op, når man har mindst én indberetning – ellers kan man ikke rigtig teste udseendet, og de forskellige id’er der skal indsættes genereres først når brugerkonfigurationen er oprettet.
+65.	Text: indsæt noget tekst. Nogle mail-programmer kan ikke læse HTML, hvorfor der skal være en alternativ tekst. Teksten skal således være den samme som HTML Der skal være udfyldt noget i Text.
+66.	Ved at klikke på opdater vises output-eksempel i højre side.
+67.	Scroll ned i bunden
+68.	Email felter: her skal man angive hvilket felt, der indeholder email-adressen, hvis indberetteren har angivet en sådan
+69.	Udvid Email feltet
+70.	Om en indberetter skal modtage en emailkvittering kan afhænge af om denne har sagt ja til at modtage email. En sådan afhængighed skal i så fald være sat som dependency i valideringsskemaet). Hvis der er indsat en afhængighed, skal der i email feltet tilføjes den property, som afhængigheden er hægtet op på. Dette kunne fx være en property, der hedder kvittering. Sæt et kryds.
+71.	Personer, anvendes kun i de emailtemplates, som skal sendes til sagsbehandlere. Her vælges de sagsbehandlere, der skal have email. Når en person er tilføjet kan vælges hvornår en sagsbehandler skal modtage en email fx ved bestemte indberetningstyper.
+
+
+# Brugerflader
+Med geo.os2geo.dk indsamles og eller redigeres data via en brugerflade.
+P.t. eksisterer 4 typer brugerflader:
+
+1.	App'en ”Rapportfrastedet.dk”, som er borgerindberetninger, der kommer til både Android, iOS og Windows mobile.
+2.	Rapportfrastedet.dk anvendes også som sagsbehandlerløsning – sagsbehandlerløsningerne kan dog ikke ses for borgerne. Sagsbehandleren kan logge ind og redigere i data (sagsbehandlerregistrering og -redigering online og offline i marken og på kontoret) 
+3.	Minimap til generel formidling på hjemmeside
+4.	Metadata – 
+Der kan videreudvikles mange flere app's til ønskede formål, hvis de ikke passer ind i én af ovenstående. 
+
+# Opret brugerflade til rapportfrastedet.dk (borger og sagsbehandler)
+1.	Log ind på geo.os2geo.dk
+2.	Klik ind på din organisation
+3.	Klik på brugerflader
+4.	Klik på rapportfrastedet.dk – der åbnes en ny fane under overskriften Info
+
+## Info
+5.	Tilføj kommunelogo (80x80 px) (kun første gang)
+6.	Rediger evt. navn
+
+## Opsætning
+7.	Klik på Opsætning
+8.	Klik på Liste for at få en liste over eksisterende opsætninger
+
+### Opret
+9.	Klik på Opret for at oprette en ny opsætning
+10.	Giv brugerfladen et navn og tilføj et logo
+11.	Din opsætning fremgår nu af listen
+
+# Din opsætning
+12.	Klik på din opsætning
+
+## Info
+13.	Upload et illustrerende foto
+14.	Rediger evt. opsætningens navn
+15.	Vælg om opsætningen skal være synlig i app’en eller ikke
+
+## Wizard
+### Kort - baggrundskort (baselayers)
+**Tiles (xyz) - Open street map**
+16.	Som baggrundskort er Open Street Map (OSM) sat på default for hele Danmark. Dette kan justeres
+17.	Udvid Open Street Map og scroll lidt ned til du kommer til Bounds
+18.	Indsæt de koordinater, der afgrænser din kommune eller ønskede område
+19.	Tip! Du kan få hjælp til at finde disse bounds på denne side: http://itouchmap.com/latlong.html, eller ved at omdanne din kommunegrænse i QGIS til EPSG:4326 og kigge i metadata.
+20.	Attribution skal være udfyldt – det er et krav for at have lov til at anvende Open Street Map data.
+**Tiles (xyz) - WMS fra Geodatastyrelsen**
+21.	Klik på det lille plus til højre for Baselayers.
+22.	Der fremkommer nu en grå bjælke uden indhold
+23.	Udvid den grå bjælke
+24.	Skriv et sigende navn for kortet
+25.	Hak af i ”Kræver ticket til Geodatastyrelsen” (der findes én fælles ticket, som benyttes for alle)
+26.	Vælg Type Tiles (xyz)
+27.	Vælg projection UTM32 / ETRS89 (EPSG:25832)
+28.	Sæt fx url til ortofoto forår: http://{s}.kortforsyningen.kms.dk/orto_foraar?ticket={ticket}&request=GetTile&version=1.0.0&service=WMTS&Layer=orto_foraar&style=default&format=image/jpeg&TileMatrixSet=View1&TileMatrix={zoom}&TileRow={y}&TileCol={x}
+eller fx skærmkortet
+http://{s}.kortforsyningen.kms.dk/topo_skaermkort_daempet?ticket={ticket}&request=GetTile&version=1.0.0&service=WMTS&Layer=dtk_skaermkort_daempet&style=default&format=image/jpeg&TileMatrixSet=View1&TileMatrix={zoom}&TileRow={y}&TileCol={x}
+29.	I attribution skrives Geodatastyrelsen
+30.	I options feltet skrives
+ {"continuousWorld":true,"zoom":"function (layer) { if (layer.z < 10) { return 'L0' + layer.z; } else { return 'L' + layer.z; } }"}
+31.	Sæt maxZoom til ca. 15 afhængig af din kommunestørrelse – eksperimenter med værdier fra 10-20.
+32.	Set Bounds
+Tip! Du kan få hjælp til at finde disse bounds på denne side: http://itouchmap.com/latlong.html, eller ved at omdanne din kommunegrænse i QGIS til EPSG:4326 og kigge i metadata.
+**MBTiles - Offline kort**
+33.	Hvis du ønsker at løsningen skal give mulighed for offline redigering, skal der oprettes et baselayer med MBtiles (dannelse af MBtiles er ikke med i denne vejledning).
+34.	Klik på det lille plus til højre for Baselayers.
+35.	Der fremkommer nu en grå bjælke uden indhold
+36.	Udvid den grå bjælke
+37.	Skriv et sigende navn for kortet
+38.	Vælg MBTiles som Type
+39.	Vælg hvilken MBTiles du ønsker (denne skal være uploaded til organisationen forinden, dette er ikke med i denne vejledning)
+
+### Kort - Overlay
+40.	Der kan laves overlay på flere forskellige måder, de mest anvendte er at bruge data fra databasen, GeoJSON filer, der uploades eller de strakslag, der er oprettet til løsningen. 
+1.	Vælg type GeoJSON og upload en en GeoJSON fil.
+
+**Databasen**
+41.	Tilføj et overlay ved at klikke på det lille plus ud for 'Overlays' og giv det et sigende navn.
+a.	Vælg Type Database og vælg herefter en database.
+b.	Hvis et overlay er den database, der skal indeholde indberetningerne, skal der sættes kryds ved ”Repliker data fra app til server, så de kan opdateres offline”. Det vil give mest mening af kalde dette lag for ”Mine indberetninger”, da det kun er den enkelte brugers indberetninger, der vises i kortet.
+c.	Hvis et overlay skal vise alle indberetningerne, skal der laves endnu et overlay med samme database, men hvor der ikke er krydset af i de to ”Repliker…” felter.
+
+**Liste**
+42.	I listen vælges de properties som man kan se, når man klikker på sin indberetning.
+
+**Formular geometry**
+Under formular opsættes de felter, der bliver vist for borgeren som skal indberette.
+43.	Tilføj geometry (vises ikke for borgerne selvom den sættes på)
+44.	Udvid geometry og sæt typen til geometry.
+45.	Under Geometrier vælges Geometri typer. Hvis borgeren kun må indberette punkter vælges fx kun Points
+46.	Fold geometry sammen.
+
+**Formular _attachments**
+47.	Tilføj formular felterne: _attachments (hvis sådanne er oprettet i databasen), udvid _attachments og tilføj de felter der er oprettet i valideringsskeamet (fx Billed1 og Billed2).
+48.	Udvid hvert felt og sæt typen til at være file.
+49.	Fold _attachments sammen
+
+**Formular properties**
+50.	Tilføj properties og udvid derefter properties og tilføj de felter, som skal vises for borgeren.
+51.	Udvid hvert felt og vælg den rigtige type afhængig af hvordan feltet skal fremstå for borgeren. Typen er default 'text'.
+52.	Hvis der skal tilføjes et af felterne er en dato, hvori der skal stemples tid og dato for selve indberetningen skal denne have type timestamp. Dette vises ikke for borgeren, medmindre det sættes kryds i readonly.
+53.	Felterne kan flyttes ved at trække og slippe
+
+Fold Formular sammen
+
+**Selection style**
+Den stil hvormed et valgt object bliver vist.
+Fold Selection style sammen.
+
+**Tematisering**
+Det kan anbefales at lave en enkelt indberetning med hver type, der skal tematiseres på. Dermed kan man under tematisering blot vælge feltet og dette bliver automatisk tematiseret.
+54.	Vælg et felt
+55.	Vælg en farveskala
+56.	Udvid den grå bjælke, hvori der står default
+57.	Giv tematiseringen et sigende navn
+58.	Foretag evt. ændringer i stilen
+59.	Fold den grå bjælke sammen (der stod før default, nu står der det navn du har valgt)
+60.	Der er nu tre felter style, pointToLayer og onEachFeature.
+61.	I style og pointToLayer står der default, men det skal erstattes med det nye navn. Det sker desværre ikke automatisk.
+
+### Widgets
+* Tilføj de ønskede widgets
+* Adressesøgning: begræns evt. adressesøgningen til kun at dække kommunen ved i options at skrive kommunekode=[kommunekode med foranstillet 0]
+* Indberetninger: Vælg hvilket lag, der er indberetningslaget
+    * Beskrivelsen er den hjælpetekst som borgeren bliver mødt med.
+* Kortkontrol: hvis lag skal kunne vælges til og fra (vis ved opstart flueben har vist ingen effekt)
+* Offlinemap: hvis løsningen skal kunne anvendes offline
+* Matrikelsøgning: er endnu ikke udviklet
+* Opgaver
+* Position: viser enhedens position – her må man prøve sig frem med valgmulighederne
+* Tracking: giver mulighed for tracking
+* Opgaver: opgavestyring
+
+### Sikkerhed
+62.	Tilføjes, hvis det kun skal være en sagsbehandlerløsning med adgangskode. Løsningen vil da ikke være synlig i rapportfrastedet appen.
+
+
+## Tekst
+Her kan hele opsætningen ses i kodeform. Den kan kopieres og genbruges i andre opsætninger og/eller deles med kolleger.
+## Minimap
+Ved at klikke på denne knap vises opsætningen som minimap i en browser.
+## Online app
+Ved at klikke på denne knap vises opsætningen i en browser, men som den kommer til at se ud online i løsningen. Direkte link til en online løsning er (kan hentes fra browserens url felt):
+http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu
+### Offline app
+Ved at klikke på denne knap vises opsætningen, som den kommer til at se ud offline i løsningen.
+Tag det direkte link til onlineløsningen og erstat
+http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/ 
+Med
+rfs:// så linket kommer til at se sådan ud:
+rfs://organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu
