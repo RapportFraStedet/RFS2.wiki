@@ -87,6 +87,7 @@ Valideringsskema på baggrund af eksisterende GeoJson fil (Upload og data)
 47.	Gem
 
 **Genbrug af skema**
+
 Schema’et kopieres ved at klikke på tekst og kopiere hele teksten. Denne tekst kan med fordel deles med kolleger.
 
 
