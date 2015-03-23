@@ -118,14 +118,18 @@ Email templates bør først sættes op efter der er lavet en brugerflade, da der
 63.	Tilføj email template:
 
     1.	Hvis indberetningens _attachment skal indsættes i email anvendes dette
+
 `    <img src="http://geo.os2geo.dk/couchdb/[database-id]/<%= doc._id %>/billede 1">`
 `    <img src="http://geo.os2geo.dk/couchdb/[database-id]/<%= doc._id %>/tn_billede 1">`
 
     2.	Alle andre oplysninger indsættes i emailen ved at skrive
-    <%= doc.properties.[property navn] %>
+
+    `<%= doc.properties.[property navn] %>`
 
     3.	Det unikke id skal bruges til at linke til indberetningen. Det indsættes med
+
 `    <a href="http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/organizations/[Organisationenn id]/[brugerfladekonfigurationsid]/menu?layer=[id på laget i brugerkonfigurationen]&id=<%= doc._id %>" target="_blank" >Åben indberetning</a>`
+
 64.	Tip! Det er bedst at sætte template op, når man har mindst én indberetning – ellers kan man ikke rigtig teste udseendet, og de forskellige id’er der skal indsættes genereres først når brugerkonfigurationen er oprettet.
 65.	Text: indsæt noget tekst. Nogle mail-programmer kan ikke læse HTML, hvorfor der skal være en alternativ tekst. Teksten skal således være den samme som HTML Der skal være udfyldt noget i Text.
 66.	Ved at klikke på opdater vises output-eksempel i højre side.
