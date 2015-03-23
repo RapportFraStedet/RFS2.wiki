@@ -94,8 +94,8 @@ Schema’et kopieres ved at klikke på tekst og kopiere hele teksten. Denne teks
 ## Sikkerhed
 49.	Klik på sikkerhed
 50.	Der er to sikkerhedsniveauer i opsætningen.
-    *Sikkerhedsniveau 1 – hvem kan se databasen
-    *Sikkerhedsniveau 2 – hvem kan rette i databasen
+    * Sikkerhedsniveau 1 – hvem kan se databasen
+    * Sikkerhedsniveau 2 – hvem kan rette i databasen
 51.	Ved oprettelse af borgerindberetninger skal sikkerhedsniveau 1 altid sættes til alle.
 52.	Tilpas sikkerhedsindstillinger (typisk Oprette:Alle, Opdatere:Bruger, Slette:Administrator)
 
