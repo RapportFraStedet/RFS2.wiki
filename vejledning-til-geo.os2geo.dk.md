@@ -133,6 +133,13 @@ Email templates bør først sættes op efter der er lavet en brugerflade, da der
 70.	Om en indberetter skal modtage en emailkvittering kan afhænge af om denne har sagt ja til at modtage email. En sådan afhængighed skal i så fald være sat som dependency i valideringsskemaet). Hvis der er indsat en afhængighed, skal der i email feltet tilføjes den property, som afhængigheden er hægtet op på. Dette kunne fx være en property, der hedder kvittering. Sæt et kryds.
 71.	Personer, anvendes kun i de emailtemplates, som skal sendes til sagsbehandlere. Her vælges de sagsbehandlere, der skal have email. Når en person er tilføjet kan vælges hvornår en sagsbehandler skal modtage en email fx ved bestemte indberetningstyper.
 
+## Fulltext
+Fuldtekstsøgning (bliver kun brugt i metadata)
+Kommer senere.
+
+
+***
+
 
 # Brugerflader
 Med geo.os2geo.dk indsamles og eller redigeres data via en brugerflade.
