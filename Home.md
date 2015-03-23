@@ -136,15 +136,10 @@ Email templates bør først sættes op efter der er lavet en brugerflade, da der
 71.	Personer, anvendes kun i de emailtemplates, som skal sendes til sagsbehandlere. Her vælges de sagsbehandlere, der skal have email. Når en person er tilføjet kan vælges hvornår en sagsbehandler skal modtage en email fx ved bestemte indberetningstyper.
 
 
-
-## Fulltext
-Fuldtekstsøgning (bliver kun brugt i metadata)
-72.	kommer senere
-
- 
 # Brugerflader
 Med geo.os2geo.dk indsamles og eller redigeres data via en brugerflade.
 P.t. eksisterer 4 typer brugerflader:
+
 1.	App'en ”Rapportfrastedet.dk”, som er borgerindberetninger, der kommer til både Android, iOS og Windows mobile.
 2.	Rapportfrastedet.dk anvendes også som sagsbehandlerløsning – sagsbehandlerløsningerne kan dog ikke ses for borgerne. Sagsbehandleren kan logge ind og redigere i data (sagsbehandlerregistrering og -redigering online og offline i marken og på kontoret) 
 3.	Minimap til generel formidling på hjemmeside
@@ -165,7 +160,7 @@ Der kan videreudvikles mange flere app's til ønskede formål, hvis de ikke pass
 7.	Klik på Opsætning
 8.	Klik på Liste for at få en liste over eksisterende opsætninger
 
-## Opret
+### Opret
 9.	Klik på Opret for at oprette en ny opsætning
 10.	Giv brugerfladen et navn og tilføj et logo
 11.	Din opsætning fremgår nu af listen
@@ -203,7 +198,7 @@ http://{s}.kortforsyningen.kms.dk/topo_skaermkort_daempet?ticket={ticket}&reques
 31.	Sæt maxZoom til ca. 15 afhængig af din kommunestørrelse – eksperimenter med værdier fra 10-20.
 32.	Set Bounds
 Tip! Du kan få hjælp til at finde disse bounds på denne side: http://itouchmap.com/latlong.html, eller ved at omdanne din kommunegrænse i QGIS til EPSG:4326 og kigge i metadata.
-MBTiles - Offline kort
+**MBTiles - Offline kort**
 33.	Hvis du ønsker at løsningen skal give mulighed for offline redigering, skal der oprettes et baselayer med MBtiles (dannelse af MBtiles er ikke med i denne vejledning).
 34.	Klik på det lille plus til højre for Baselayers.
 35.	Der fremkommer nu en grå bjælke uden indhold
@@ -221,7 +216,8 @@ MBTiles - Offline kort
 a.	Vælg Type Database og vælg herefter en database.
 b.	Hvis et overlay er den database, der skal indeholde indberetningerne, skal der sættes kryds ved ”Repliker data fra app til server, så de kan opdateres offline”. Det vil give mest mening af kalde dette lag for ”Mine indberetninger”, da det kun er den enkelte brugers indberetninger, der vises i kortet.
 c.	Hvis et overlay skal vise alle indberetningerne, skal der laves endnu et overlay med samme database, men hvor der ikke er krydset af i de to ”Repliker…” felter.
-Liste
+
+**Liste**
 42.	I listen vælges de properties som man kan se, når man klikker på sin indberetning.
 
 **Formular geometry**
@@ -235,6 +231,7 @@ Under formular opsættes de felter, der bliver vist for borgeren som skal indber
 47.	Tilføj formular felterne: _attachments (hvis sådanne er oprettet i databasen), udvid _attachments og tilføj de felter der er oprettet i valideringsskeamet (fx Billed1 og Billed2).
 48.	Udvid hvert felt og sæt typen til at være file.
 49.	Fold _attachments sammen
+
 **Formular properties**
 50.	Tilføj properties og udvid derefter properties og tilføj de felter, som skal vises for borgeren.
 51.	Udvid hvert felt og vælg den rigtige type afhængig af hvordan feltet skal fremstå for borgeren. Typen er default 'text'.
@@ -242,6 +239,7 @@ Under formular opsættes de felter, der bliver vist for borgeren som skal indber
 53.	Felterne kan flyttes ved at trække og slippe
 
 Fold Formular sammen
+
 **Selection style**
 Den stil hvormed et valgt object bliver vist.
 Fold Selection style sammen.
@@ -261,7 +259,7 @@ Det kan anbefales at lave en enkelt indberetning med hver type, der skal tematis
 •	Tilføj de ønskede widgets
 •	Adressesøgning: begræns evt. adressesøgningen til kun at dække kommunen ved i options at skrive kommunekode=[kommunekode med foranstillet 0]
 •	Indberetninger: Vælg hvilket lag, der er indberetningslaget
-•	Beskrivelsen er den hjælpetekst som borgeren bliver mødt med.
+o	Beskrivelsen er den hjælpetekst som borgeren bliver mødt med.
 •	Kortkontrol: hvis lag skal kunne vælges til og fra (vis ved opstart flueben har vist ingen effekt)
 •	Offlinemap: hvis løsningen skal kunne anvendes offline
 •	
@@ -282,12 +280,10 @@ Ved at klikke på denne knap vises opsætningen som minimap i en browser.
 ## Online app
 Ved at klikke på denne knap vises opsætningen i en browser, men som den kommer til at se ud online i løsningen. Direkte link til en online løsning er (kan hentes fra browserens url felt):
 http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu
-## Offline app
+### Offline app
 Ved at klikke på denne knap vises opsætningen, som den kommer til at se ud offline i løsningen.
 Tag det direkte link til onlineløsningen og erstat
 http://geo.os2geo.dk/couchdb/app-d2121ee08caf832b73a160f9ea022ad9/_design/app2/web/index2.html#/ 
 Med
 rfs:// så linket kommer til at se sådan ud:
-rfs://organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu 
-
- 
+rfs://organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu
