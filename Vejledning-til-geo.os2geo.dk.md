@@ -1,5 +1,6 @@
 23-03-2015 version 1
 
+Link til videoer: [https://www.youtube.com/channel/UCwQNTiTcOrkxfzaWmT1FetQ/playlists](https://www.youtube.com/channel/UCwQNTiTcOrkxfzaWmT1FetQ/playlists)
 
 # Forberedelse
 
