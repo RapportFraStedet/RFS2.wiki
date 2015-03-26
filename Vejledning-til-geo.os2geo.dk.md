@@ -2,6 +2,10 @@
 
 Link til videoer: [https://www.youtube.com/channel/UCwQNTiTcOrkxfzaWmT1FetQ/playlists](https://www.youtube.com/channel/UCwQNTiTcOrkxfzaWmT1FetQ/playlists)
 
+
+Link til hjælpefiler: [https://github.com/RapportFraStedet/RFS2/tree/master/geo.os2geo.dk](https://github.com/RapportFraStedet/RFS2/tree/master/geo.os2geo.dk)
+
+
 # Forberedelse
 
 1.	Option: Dan en tabel template i MSSQL eller som shapefil i QGIS, som kan danne basis for at oprette skemaer i geo.os2geo.dk (script i pakke)
