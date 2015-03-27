@@ -1,4 +1,4 @@
-23-03-2015 version 1
+27-03-2015 version 2
 
 Link til videoer: [https://www.youtube.com/channel/UCwQNTiTcOrkxfzaWmT1FetQ/playlists](https://www.youtube.com/channel/UCwQNTiTcOrkxfzaWmT1FetQ/playlists)
 
@@ -236,6 +236,7 @@ Tip! Du kan få hjælp til at finde disse bounds på denne side: [http://itouchm
     1. Vælg Type Database og vælg herefter en database.
     2. Hvis et overlay er den database, der skal indeholde indberetningerne, skal der sættes kryds ved ”Repliker data fra app til server, så de kan opdateres offline”. Det vil give mest mening af kalde dette lag for ”Mine indberetninger”, da det kun er den enkelte brugers indberetninger, der vises i kortet.
     3.Hvis et overlay skal vise alle indberetningerne, skal der laves endnu et overlay med samme database, men hvor der ikke er krydset af i de to ”Repliker…” felter.
+    4. Hvis sagsbehandleren skal kunne rette i felterne skal der krydses af i både "repliker data fra server til app" og "Repliker data fra app til server".
 
 **Liste**
 
