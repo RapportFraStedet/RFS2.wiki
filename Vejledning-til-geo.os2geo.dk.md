@@ -1,4 +1,4 @@
-27-03-2015 version 2
+31-03-2015 version 3
 
 Link til videoer: [https://www.youtube.com/channel/UCwQNTiTcOrkxfzaWmT1FetQ/playlists](https://www.youtube.com/channel/UCwQNTiTcOrkxfzaWmT1FetQ/playlists)
 
@@ -287,6 +287,8 @@ Det kan anbefales at lave en enkelt indberetning med hver type, der skal tematis
 * Adressesøgning: begræns evt. adressesøgningen til kun at dække kommunen ved i options at skrive kommunekode=[kommunekode med foranstillet 0]
 * Indberetninger: Vælg hvilket lag, der er indberetningslaget
     * Beskrivelsen er den hjælpetekst som borgeren bliver mødt med.
+    * Start ved opstart - Boksen med valgmulighederne 'Brug geometri' eller 'Placer punkt' vises ved opstarten.
+    * Vis kvittering - giver mulighed for at skrive en afslutende bemærkning ala 'Tak for din indberetning' og valgmulighederne 'Tilbage til menu' og 'Ny indberetning' vises.
 * Kortkontrol: hvis lag skal kunne vælges til og fra (vis ved opstart flueben har vist ingen effekt)
 * Offlinemap: hvis løsningen skal kunne anvendes offline
 * Matrikelsøgning: er endnu ikke udviklet
@@ -313,3 +315,11 @@ Tag det direkte link til onlineløsningen og erstat
 Med
 rfs:// så linket kommer til at se sådan ud:
 `rfs://organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu`
+
+
+Version 2:
+Tilføjet link til pakker og link til videoer
+
+Version 3: 
+Widgeten Mine indberetninger - stat ved opstart og mulighed for kvittering i app'en
+
