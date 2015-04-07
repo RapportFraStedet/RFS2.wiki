@@ -247,7 +247,7 @@ I listen vælges de properties som man kan se, når man klikker på sin indberet
 
 Under formular opsættes de felter, der bliver vist for borgeren som skal indberette.
 43.	Tilføj geometry (vises ikke for borgerne selvom den sættes på)
-44.	Udvid geometry og sæt typen til geometry.
+44.	Udvid geometry og sæt typen til geometry (default).
 45.	Under Geometrier vælges Geometri typer. Hvis borgeren kun må indberette punkter vælges fx kun Points
 46.	Fold geometry sammen.
 
@@ -260,8 +260,8 @@ Under formular opsættes de felter, der bliver vist for borgeren som skal indber
 **Formular properties**
 
 50.	Tilføj properties og udvid derefter properties og tilføj de felter, som skal vises for borgeren.
-51.	Udvid hvert felt og vælg den rigtige type afhængig af hvordan feltet skal fremstå for borgeren. Typen er default 'text'.
-52.	Hvis der skal tilføjes et af felterne er en dato, hvori der skal stemples tid og dato for selve indberetningen skal denne have type timestamp. Dette vises ikke for borgeren, medmindre det sættes kryds i readonly.
+51.	Udvid hvert felt og vælg den rigtige type afhængig af hvordan feltet skal fremstå for borgeren. Typen er default 'text'. Type er checkbox til booleanfelter, textarea eller text til stringfelter, email til Emailfelter, radio til valgfelter etc.
+52.	Hvis et af felterne er en dato, hvori der skal stemples tid og dato for selve indberetningen skal denne have type timestamp. Dette vises ikke for borgeren, medmindre der sættes kryds i readonly.
 53.	Felterne kan flyttes ved at trække og slippe
 
 Fold Formular sammen
