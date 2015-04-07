@@ -44,13 +44,13 @@ Valideringsskema på baggrund af eksisterende GeoJson fil (Upload og data)
 9.	Du kan nu finde en grå bjælke, hvori der står properties – denne er allerede udvidet. Herunder finder du en række gule bjælker - disse er såkaldte properties (kan sammenlignes med kolonner i en tabel). Læg mærke til de gule overskrifter ”geometry” og ”properties”, det er primært dem der skal redigeres. Derudover skal der tilføjes en ekstra property, der skal hedde _attachments, hvis man fx ønsker at kunne vedhæfte billeder og/eller filer til en registrering, se videre forklaring nedenfor.
 
 ### _attachments
-10.	Klik på det lille plus ud for properties i den grå bjælke, hvori der står properties.
-11.	Der tilføjes en gul bjælke, hvori der står et langt id.
-12.	Omdøb id’et til _attachments.
+10.	Klik på det lille plus i den grå bjælke, hvori der står properties.
+11.	Der tilføjes en gul bjælke med et langt id.
+12.	Omdøb id’et til _attachments (brug gerne copy paste, så det bliver helt korrekt skrevet).
 13.	Udvid _attachments
-14.	additionalProperties sættes til Ja
-15.	Udvid den blå bjælke, hvori der står string
-16.	Vælg Object som type
+14.	Udvid den blå bjælke, hvori der står string
+15.	Vælg Object som type
+16.	Skift additionalProperties til Ja (står default som skema)
 17.	Under dette object findes endnu en grå bjælke med properties.
 18.	Klik på det lille plus ud for properties i den grå bjælke.
 19.	Der fremkommer nu en gul bjælke der har et langt id
@@ -65,7 +65,7 @@ Valideringsskema på baggrund af eksisterende GeoJson fil (Upload og data)
 
 ### geometry
 28.	Udvid ”geometry”
-29.	Geometry skal være required (default)
+29.	Geometry skal være required (default) - tilføj en title, der bliver vist i dialogboksen for brugeren fx "Vælg placering" eller "Hvor?"
 30.	Der fremkommer en blå object bjælke, udvid denne og scroll lidt ned til du ser seks gule bjælker, der hver indeholder en geometritype.
 31.	geometry behøver ikke nødvendigvis at blive tilrettet, da det styres gennem brugerfladen, hvilke geometrityper, der må indberettes.
 32.	Hvis det er meget nødvendigt at skemaet kun indeholder en eller flere bestemte geometrityper kan de overflødige typer slettes ved at klikke på det lille kryds til højre i den gule bjælke.
@@ -322,4 +322,3 @@ Tilføjet link til pakker og link til videoer
 
 Version 3: 
 Widgeten Mine indberetninger - stat ved opstart og mulighed for kvittering i app'en
-
