@@ -232,9 +232,10 @@ Tip! Du kan få hjælp til at finde disse bounds på denne side: [http://itouchm
 
 **Databasen**
 
-41.	Tilføj et overlay ved at klikke på det lille plus ud for 'Overlays' og giv det et sigende navn.
-    1. Vælg Type Database og vælg herefter en database.
-    2. Hvis et overlay er den database, der skal indeholde indberetningerne, skal der sættes kryds ved ”Repliker data fra app til server, så de kan opdateres offline”. Det vil give mest mening af kalde dette lag for ”Mine indberetninger”, da det kun er den enkelte brugers indberetninger, der vises i kortet.
+41.	Tilføj et overlay ved at klikke på det lille plus ud for 'Overlays', udvid den blanke grå bjælke og giv det et sigende navn, fx Indberetninger, sæt kryds ved "Vis ved opstart" - scroll længere ned.
+OBS! vejledninger er ikke helt retvisende her - der skal være lidt bedre forklaringer, kommer forhåbentlig senere.
+    1. Vælg Type Database og vælg herefter den database, der er oprettet ovenfor.
+    2. Hvis et overlay er den database, der skal indeholde indberetningerne, skal der sættes kryds ved ”Repliker data fra app til server, så de kan opdateres offline”. I dette tilfælde vil det give mest mening af kalde dette lag for ”Mine indberetninger”, da det kun er den enkelte brugers indberetninger, der vises i kortet.
     3.Hvis et overlay skal vise alle indberetningerne, skal der laves endnu et overlay med samme database, men hvor der ikke er krydset af i de to ”Repliker…” felter.
     4. Hvis sagsbehandleren skal kunne rette i felterne skal der krydses af i både "repliker data fra server til app" og "Repliker data fra app til server".
 
