@@ -202,8 +202,8 @@ Der kan videreudvikles mange flere app's til ønskede formål, hvis de ikke pass
 22.	Der fremkommer nu en grå bjælke uden indhold
 23.	Udvid den grå bjælke
 24.	Skriv et sigende navn for kortet
-25.	Hak af i ”Kræver ticket til Geodatastyrelsen” (der findes én fælles ticket, som benyttes for alle)
-26.	Vælg Type Tiles (xyz)
+25.	Vælg Type Tiles (xyz)
+26.	Hak af i ”Kræver ticket til Geodatastyrelsen” (der findes én fælles ticket, som benyttes for alle)
 27.	Vælg projection UTM32 / ETRS89 (EPSG:25832)
 28.	Sæt fx url til ortofoto forår: 
 `http://{s}.kortforsyningen.kms.dk/orto_foraar?ticket={ticket}&request=GetTile&version=1.0.0&service=WMTS&Layer=orto_foraar&style=default&format=image/jpeg&TileMatrixSet=View1&TileMatrix={zoom}&TileRow={y}&TileCol={x}`
