@@ -89,8 +89,8 @@ Valideringsskema på baggrund af eksisterende GeoJson fil (Upload og data)
 42.	Hvis en borger skal have en kvittering såfremt denne har opgivet sin emailadresse og valgt at ville modtage en kvittering, skal der sættes dependencies.
 43.	Lige under de forskellige gule bjælker med properties er der en grå bjælke, hvori der står dependencies.
 44.	Klik på den lille +property knap i den grå bjælke, med et langt id. Dette omdøbes til fx Kvittering.
-45.	Der fremkommer en ny gul bjælke
-46.	Dernæst tilføjes i det blanke felt den property, som Kvittering skal være afhængig af – altså Email property.
+45.	Der fremkommer en ny gul bjælke, som udvides.
+46.	Tilføj i det blanke felt den property, som Kvittering skal være afhængig af – altså Email property.
 47.	Gem
 
 **Genbrug af skema**
