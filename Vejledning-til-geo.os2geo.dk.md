@@ -75,16 +75,16 @@ Valideringsskema på baggrund af eksisterende GeoJson fil (Upload og data)
 ### properties
 35.	Udvid properties
 36.	Der fremkommer en grå bjælke, hvori der står type (bemærk at det ikke er den gule bjælke lige nedenunder, hvor der også står type)
-37.	Udvid den grå bjælke og herunder den blå bjælke hvori der står object og scroll lidt ned.
+37.	Udvid den grå bjælke og herunder den blå bjælke, hvori der står object og scroll lidt ned.
 38.	De kolonner, der var med i den uploadede GeoJSON fil er automatisk blevet oprettet som properties.
 39.	Udvid hver property én for én
     1.	Hvis en property er påkrævet skal der afkrydses ud for ”required”.
     2.	Hvis en property altid skal være udfyldt med en default værdi skrives dette i default feltet
-    3.	I titlen kan skrives en mere sigende beskrivelse, der bliver synlig i formularen.
+    3.	I titlen kan skrives en mere sigende beskrivelse, der bliver synlig i formularen fx "Vælg en type".
 40.	Hver property har en grå bjælke hvori der står type, udvid denne og kontroller eller tilpas datatypen:
     1.	Hvis en property skal have foruddefinerede valgmuligheder, skal typen være string og værdierne tilføjes under enum.
     2.	Hvis en property er en dato skal typen være string og formatet skal sættes til data-time
-    3.	Hvis en property skal anvendes som ja/nej felt-typen skal vælges boolean. Hvis borgeren fx skal angive om denne ønsker en email kvittering, skal der være en property til at indeholde denne information. Den kunne fx hedde Kvittering.
+    3.	Hvis en property skal anvendes som ja/nej felt-typen skal vælges boolean. Hvis borgeren fx skal angive om denne ønsker en email kvittering, skal der være en property til at indeholde denne information. Den kunne fx hedde Kvittering. Angiv title til fx "Ønsker du en emailkvittering?"
 41.	Der kan tilføjes flere properties efter behov.
 42.	Hvis en borger skal have en kvittering såfremt denne har opgivet sin emailadresse og valgt at ville modtage en kvittering, skal der sættes dependencies.
 43.	Lige under de forskellige gule bjælker med properties er der en grå bjælke, hvori der står dependencies.
