@@ -41,7 +41,7 @@ Valideringsskema på baggrund af eksisterende GeoJson fil (Upload og data)
 6.	Klik på Validering
 7.	Der oprettes automatisk et valideringsskema med geometri ud fra den uploadede GeoJSON. Skemaet skal nu tilpasses. Et skema er bygget op af en række forskellige niveauer, som opsætningen afspejler.
 8.	Nederst i skemaer ses en blå bjælke, hvori der står object. Udvid den blå bjælke.
-9.	Du kan nu finde en grå bjælke, hvori der står properties – denne er allerede udvidet. Herunder finder du en række gule bjælker - disse er porperties. Læg mærke til de gule overskrifter ”geometry” og ”properties”, det er primært dem der skal redigeres. Derudover skal der tilføjes en ekstra property, der skal hedde _attachments, hvis man fx ønsker at kunne vedhæfte billeder og/eller filer til en registrering, se videre forklaring nedenfor.
+9.	Du kan nu finde en grå bjælke, hvori der står properties – denne er allerede udvidet. Herunder finder du en række gule bjælker - disse er såkaldte properties (kan sammenlignes med kolonner i en tabel). Læg mærke til de gule overskrifter ”geometry” og ”properties”, det er primært dem der skal redigeres. Derudover skal der tilføjes en ekstra property, der skal hedde _attachments, hvis man fx ønsker at kunne vedhæfte billeder og/eller filer til en registrering, se videre forklaring nedenfor.
 
 ### _attachments
 10.	Klik på det lille plus ud for properties i den grå bjælke, hvori der står properties.
