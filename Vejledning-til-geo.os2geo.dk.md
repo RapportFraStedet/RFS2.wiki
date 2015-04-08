@@ -1,4 +1,4 @@
-31-03-2015 version 3
+08-04-2015 version 4
 
 Link til videoer: [https://www.youtube.com/channel/UCwQNTiTcOrkxfzaWmT1FetQ/playlists](https://www.youtube.com/channel/UCwQNTiTcOrkxfzaWmT1FetQ/playlists)
 
@@ -236,13 +236,12 @@ Tip! Du kan få hjælp til at finde disse bounds på denne side: [http://itouchm
 
 
     1. Vælg Type Database og vælg herefter den database, der er oprettet ovenfor.
-    2. Hvis et overlay er den database, der skal indeholde indberetningerne, skal der sættes kryds ved ”Repliker data fra app til server, så de kan opdateres offline”. I dette tilfælde vil det give mest mening af kalde dette lag for ”Mine indberetninger”, da det kun er den enkelte brugers indberetninger, der vises i kortet.
-    3.Hvis et overlay skal vise alle indberetningerne, skal der laves endnu et overlay med samme database, men hvor der ikke er krydset af i de to ”Repliker…” felter.
-    4. Hvis sagsbehandleren skal kunne rette i felterne skal der krydses af i både "repliker data fra server til app" og "Repliker data fra app til server".
+    2. Hvis et overlay er den database, der skal indeholde indberetningerne, skal der sættes kryds ved ”Repliker data fra app til server, så de kan opdateres offline”.
+    3. Hvis sagsbehandleren skal kunne rette i felterne skal der krydses af i både "repliker data fra server til app" og "Repliker data fra app til server".
 
-Repliker data fra ser til app, så de kan vises offline:
-Repliker data fra app til server, så de kan opdateres offline:
-Hvis kun offline data:
+Repliker data fra server til app, så de kan vises offline: Borger/sagsbehandler får synkoniseret eksisterende indberetninger.
+Repliker data fra app til server, så de kan opdateres offline: Borgerens/sagsbehandlerens indberetninger og ændringer synkoniseres med serveren, så snart der er netforbindelse igen.
+Vis kun offline data: Borger/sagsbehandler får kun vist egne indberetninger. 
 
 **Liste**
 
@@ -323,8 +322,13 @@ rfs:// så linket kommer til at se sådan ud:
 `rfs://organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu`
 
 
+
 Version 2:
 Tilføjet link til pakker og link til videoer
 
 Version 3: 
 Widgeten Mine indberetninger - stat ved opstart og mulighed for kvittering i app'en
+
+Version 4:
+Opdateret afsnittet vedr. overlays
+
