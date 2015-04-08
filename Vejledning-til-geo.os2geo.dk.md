@@ -10,7 +10,7 @@ Link til hjælpefiler: [https://github.com/RapportFraStedet/RFS2/tree/master/geo
 
 1.	Option: Dan en tabel template i MSSQL eller som shapefil i QGIS, som kan danne basis for at oprette skemaer i geo.os2geo.dk ([script i pakke](https://github.com/RapportFraStedet/RFS2/blob/master/geo.os2geo.dk/ny%20geojson%20i%20mssql.sql.txt))
 2.	Eksporter denne template til GeoJSON (UTF-8, EPSG:4326) – brug [QGIS](http://qgis.org) til dette
-3.	Eksporter GeoJSON med polygon til straksafgørelse, der må kun være én polygon pr. GeoJSON, eksempel én fil til kommunegrænse inden for hvilken man gerne må indberette og én fil til statsveje inden for hvilken man ikke må indberette. Der skal som minimum være en afgrænsning af det område inden for hvilket der må indberettes, typisk kommuen ([link til eksempel filer](https://github.com/RapportFraStedet/RFS2/tree/master/geo.os2geo.dk/straks)).
+3.	Eksporter GeoJSON med polygon til straksafgørelse, der må kun være én polygon pr. GeoJSON, eksempel én fil til kommunegrænse inden for hvilken man gerne må indberette og én fil til statsveje inden for hvilken man ikke må indberette. Der skal som minimum være en afgrænsning af det område inden for hvilket der må indberettes, typisk kommunen ([link til eksempel filer](https://github.com/RapportFraStedet/RFS2/tree/master/geo.os2geo.dk/straks)).
 4.	Option: Hav en email-template klar ([se i pakke](https://github.com/RapportFraStedet/RFS2/tree/master/geo.os2geo.dk/EmailTemplate)) (hav evt. en prototype af en emailkvittering klar som pdf eller skitse i anden form)
 5.	Option: Et regneark eller lignende med overblik over alle indberetningsemner og typer.
 6.	Option: Folder med ikoner til indberetninger ([eksempler](https://github.com/RapportFraStedet/RFS2/tree/master/geo.os2geo.dk/ikoner))
