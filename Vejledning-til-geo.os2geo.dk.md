@@ -117,10 +117,10 @@ Email templates bør først sættes op efter der er lavet en brugerflade, da der
 
 56.	Klik på emailtemplate og opret en email-kvittering
 57.	Navnet på kvitteringen kommer til at stå i emailens emne-felt.
-58.	Der kan oprettes en email-template for hver action (opret, )
+58.	Der kan oprettes en email-template for hver action (opret, opdater og slet)
 59.	Klik på den oprettede kvittering
-60.	Vælg action: opret,
-61.	Hav en css klar og kopier dette ind i CSS feltet
+60.	Vælg action: opret, opdater eller slet
+61.	Hav en css klar og kopier dette ind i CSS feltet (CSS = stylesheet).
 62.	Hav en HTML klar og kopier denne ind i HTML feltet.
 63.	Tilføj email template:
     1. Hvis indberetningens _attachment skal indsættes i email anvendes dette:
@@ -238,6 +238,10 @@ OBS! vejledninger er ikke helt retvisende her - der skal være lidt bedre forkla
     2. Hvis et overlay er den database, der skal indeholde indberetningerne, skal der sættes kryds ved ”Repliker data fra app til server, så de kan opdateres offline”. I dette tilfælde vil det give mest mening af kalde dette lag for ”Mine indberetninger”, da det kun er den enkelte brugers indberetninger, der vises i kortet.
     3.Hvis et overlay skal vise alle indberetningerne, skal der laves endnu et overlay med samme database, men hvor der ikke er krydset af i de to ”Repliker…” felter.
     4. Hvis sagsbehandleren skal kunne rette i felterne skal der krydses af i både "repliker data fra server til app" og "Repliker data fra app til server".
+
+Repliker data fra ser til app, så de kan vises offline:
+Repliker data fra app til server, så de kan opdateres offline:
+Hvis kun offline data:
 
 **Liste**
 
