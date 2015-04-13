@@ -321,7 +321,9 @@ Med
 rfs:// så linket kommer til at se sådan ud:
 `rfs://organizations/d2121ee08caf832b73a160f9ea0024ff/89ebdc9e952a884d34802da0b1fcf4e6/menu`
 
-
+# onEachFeature
+Hvis man i app’en vil lave links i popup (onEachFeature): <br>
+<a onclick='window.open(\""+feature.properties.Link+"\", \"_system\")' style='cursor:pointer'>Link</a>
 
 Version 2:
 Tilføjet link til pakker og link til videoer
@@ -331,4 +333,3 @@ Widgeten Mine indberetninger - stat ved opstart og mulighed for kvittering i app
 
 Version 4:
 Opdateret afsnittet vedr. overlays
-
