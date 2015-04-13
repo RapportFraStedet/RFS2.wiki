@@ -278,6 +278,7 @@ Fold Selection style sammen.
 **Tematisering**
 
 Det kan anbefales at lave en enkelt indberetning med hver type, der skal tematiseres på. Dermed kan man under tematisering blot vælge feltet og dette bliver automatisk tematiseret.
+
 54.	Vælg et felt
 55.	Vælg en farveskala
 56.	Udvid den grå bjælke, hvori der står default
