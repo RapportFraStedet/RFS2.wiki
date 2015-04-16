@@ -212,7 +212,7 @@ eller fx skærmkortet
 29.	I attribution skrives Geodatastyrelsen
 30.	I options feltet skrives
 ` {"continuousWorld":true,"zoom":"function (layer) { if (layer.z < 10) { return 'L0' + layer.z; } else { return 'L' + layer.z; } }"}`
-31.	Sæt maxZoom til ca. 15 afhængig af din kommunestørrelse – eksperimenter med værdier fra 10-20.
+31.	Sæt maxZoom til 13 (bestemt af geodatastyrelsen).
 32.	Set Bounds
 Tip! Du kan få hjælp til at finde disse bounds på denne side: [http://itouchmap.com/latlong.html](http://itouchmap.com/latlong.html), eller ved at omdanne din kommunegrænse i QGIS til EPSG:4326 og kigge i metadata.
 
